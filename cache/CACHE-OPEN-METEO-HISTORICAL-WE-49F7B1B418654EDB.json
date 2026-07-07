@@ -1,0 +1,15 @@
+{
+  "cache_id": "CACHE-OPEN-METEO-HISTORICAL-WE-49F7B1B418654EDB",
+  "citation": "Open-Meteo Historical Weather API, https://open-meteo.com/en/docs/historical-weather-api",
+  "normalization_rule": "coldest_hour_two_digit",
+  "normalized_value": "23",
+  "query": {
+    "city": "Dresden, Germany",
+    "date": "2013-03-13",
+    "timezone": "Europe/Berlin"
+  },
+  "raw_response_hash": "sha256:34710b346dc82b7fb5705148a8b46dafb9dc92856eee46b63822df0b149bb57d",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Open-Meteo Historical Weather API",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.0504&longitude=13.7373&start_date=2013-03-13&end_date=2013-03-13&hourly=temperature_2m&timezone=Europe%2FBerlin"
+}

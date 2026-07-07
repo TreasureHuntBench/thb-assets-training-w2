@@ -1,0 +1,14 @@
+{
+  "cache_id": "CACHE-WIKIPEDIA-REST-PAGE-SUMM-6730641BE00763B0",
+  "citation": "Wikimedia REST API page summary, https://en.wikipedia.org/api/rest_v1/",
+  "normalization_rule": "verbatim",
+  "normalized_value": "Q2079",
+  "query": {
+    "field": "wikibase_item",
+    "page": "Leipzig"
+  },
+  "raw_response_hash": "sha256:90304ff6023b13e416c70c1f9c4efd6f2ce2db54116aa2950b7910c72cb37194",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Wikipedia REST page summary",
+  "source_url": "https://en.wikipedia.org/api/rest_v1/page/summary/Leipzig"
+}

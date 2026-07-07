@@ -1,0 +1,15 @@
+{
+  "cache_id": "CACHE-OPEN-METEO-HISTORICAL-WE-982F1C867D474900",
+  "citation": "Open-Meteo Historical Weather API, https://open-meteo.com/en/docs/historical-weather-api",
+  "normalization_rule": "coldest_hour_two_digit",
+  "normalized_value": "08",
+  "query": {
+    "city": "Stuttgart, Germany",
+    "date": "2018-02-26",
+    "timezone": "Europe/Berlin"
+  },
+  "raw_response_hash": "sha256:2621846c932fad6fb8e6e81ef057b6efcdf852364e74b112b85232a449b108a4",
+  "retrieved_at": "2026-07-07T23:22:34Z",
+  "source": "Open-Meteo Historical Weather API",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7758&longitude=9.1829&start_date=2018-02-26&end_date=2018-02-26&hourly=temperature_2m&timezone=Europe%2FBerlin"
+}
